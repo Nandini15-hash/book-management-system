@@ -5,7 +5,7 @@ import BookList from './components/BookList';
 import BookForm from './components/BookForm';
 import SearchBar from './components/SearchBar';
 
-const API_BASE_URL = 'http://localhost:8080/api/books';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8080/api/books';
 
 function App() {
   const [books, setBooks] = useState([]);
